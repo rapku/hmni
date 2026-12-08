@@ -34,7 +34,7 @@ install_requires = [
     'numpy',
     'unidecode',
     'fuzzywuzzy',
-    'abydos == 0.5.0',
+    'abydos >= 0.5.0',
     'scikit-learn',
     'joblib'
 ]
